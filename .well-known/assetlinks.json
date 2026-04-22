@@ -1,0 +1,10 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "link.yggdrasil.yggstack.android",
+    "sha256_cert_fingerprints": [
+      "61:6A:2C:15:C6:3A:23:CE:6D:EF:21:02:B4:36:4E:EA:04:93:DD:09:E9:0E:AE:72:8E:92:AB:DC:B3:54:FB:23"
+    ]
+  }
+}]
